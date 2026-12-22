@@ -33,3 +33,7 @@ On sites with their own domain that answered, 754 of 2,088 (36%) have one. 701 k
 If a site is listed wrong or has changed, please open an issue.
 
 The article: https://scriptxeno.github.io/posts/llms-txt-adoption-developer-sites/ (from 10 February 2027)
+
+## Licence
+
+Code MIT. Data CC BY 4.0: cite "ScriptXeno, llms.txt on developer sites, December 2026" and link the article.
